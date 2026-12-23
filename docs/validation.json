@@ -1,0 +1,28 @@
+{
+  "simulations": 5000,
+  "false_positive_rate": {
+    "two-proportion z-test": 0.0516,
+    "Welch t-test": 0.0548,
+    "CUPED": 0.0522,
+    "delta method (ratio)": 0.052,
+    "naive ratio z-test": 0.321
+  },
+  "ci_coverage_cuped": 0.9478,
+  "power_target": 0.8,
+  "power_achieved": 0.7966,
+  "power_n_per_arm": 14749,
+  "cuped_variance_removed": 0.2506,
+  "cuped_variance_removed_demo": 0.1678,
+  "peeking_20_looks_no_effect": {
+    "look_once": 0.0436,
+    "peek_z_test": 0.2424,
+    "peek_msprt": 0.007,
+    "msprt_avg_sample": 0.997
+  },
+  "peeking_20_looks_real_effect": {
+    "look_once": 0.9986,
+    "peek_z_test": 0.9994,
+    "peek_msprt": 0.9758,
+    "msprt_avg_sample": 0.4442
+  }
+}
