@@ -1,5 +1,7 @@
 # Experiment Lab: A/B testing tool
 
+**[Open the live app](https://manasi-experiment-lab.streamlit.app)** · [![CI](https://github.com/ManasiRawas/ab-testing-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/ManasiRawas/ab-testing-lab/actions/workflows/ci.yml)
+
 **Size a test, read the result correctly, and get a clear decision: ship, do not ship, or invalid.** A tested statistics engine (`abkit`) with a Streamlit app on top.
 
 ![analyse](docs/analyse.png)
